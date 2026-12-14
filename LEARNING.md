@@ -16,3 +16,9 @@ A simple public log of what I am learning. I am a beginner programmer and use AI
 - No customer or supplier information
 - Say clearly when a project is planned, learning material, or AI-assisted
 - Prefer small working tools with tests and examples
+
+## Entries
+
+| Date | Focus | What I built / learned | Next step |
+| --- | --- | --- | --- |
+| 2026-12-14 | HTML/CSS/JavaScript + GitHub Pages | Expanded DeskScan Chemistry into a bilingual study website: 118-element periodic table, molar mass & percent composition, equation balancer, pH, dilution & limiting-reagent calculators, solubility, flashcards/quiz, Dark Mode. Learned: RTL layout, keeping chemical formulas left-to-right, significant figures, and accuracy notes. | Test on mobile, fix issues, add screenshots to the project README |
