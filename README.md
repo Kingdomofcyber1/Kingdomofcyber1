@@ -30,7 +30,7 @@ More study notes: [Electrochemistry](https://github.com/Kingdomofcyber1/electroc
 - Git and GitHub: branches, pull requests, Issues, and safe publishing
 - Data basics: CSV cleaning, public APIs, and simple dashboards
 - Chemistry + software: study tools and clear scientific notes
-- Oracle online course "What is AI?" (in progress)
+- Oracle online course "What is AI?" — currently studying this semester, in progress; not completed
 
 📓 My progress notes: [LEARNING.md](LEARNING.md)
 
