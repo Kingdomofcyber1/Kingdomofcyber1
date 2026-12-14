@@ -34,6 +34,5 @@ I build practical tools with AI assistance while I learn programming step by ste
 
 ## Connect
 
-- Kings Shop: https://kingsshop.store
 - Kings Shop helper bot: https://t.me/kings_shop_helper_bot
 - Location: Egypt
