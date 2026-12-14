@@ -10,10 +10,11 @@ Founder of **Kings Shop**, developer, and chemistry student based in Egypt. I bu
 
 ## Featured projects
 
-- [Kings-shop](https://github.com/Kingdomofcyber1/Kings-shop) — store management system
-- [deskscan-chemistry](https://github.com/Kingdomofcyber1/deskscan-chemistry) — chemistry-focused software project
+- [Kings-shop](https://github.com/Kingdomofcyber1/Kings-shop) — public home for Kings Shop tools and automation
 - [electrochem](https://github.com/Kingdomofcyber1/electrochem) — electrochemistry notes and experiments
+- [General-Physics-](https://github.com/Kingdomofcyber1/General-Physics-) — interactive physics study pages ([live site](https://kingdomofcyber1.github.io/General-Physics-/))
 - [Data-Engineering-Notes](https://github.com/Kingdomofcyber1/Data-Engineering-Notes) — data engineering learning notes
+- [programming](https://github.com/Kingdomofcyber1/programming) — programming and Python study notes
 
 ## Connect
 
