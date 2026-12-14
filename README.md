@@ -30,6 +30,7 @@ More study notes: [Electrochemistry](https://github.com/Kingdomofcyber1/electroc
 - Git and GitHub: branches, pull requests, Issues, and safe publishing
 - Data basics: CSV cleaning, public APIs, and simple dashboards
 - Chemistry + software: study tools and clear scientific notes
+- Oracle online course "What is AI?" (in progress)
 
 📓 My progress notes: [LEARNING.md](LEARNING.md)
 
@@ -45,6 +46,7 @@ More study notes: [Electrochemistry](https://github.com/Kingdomofcyber1/electroc
 
 - Kings Shop helper bot: https://t.me/kings_shop_helper_bot
 - Location: Egypt
+- LinkedIn: https://www.linkedin.com/in/ali-ahmed-zahran/
 
 ## Roadmap & language plan
 
