@@ -1,36 +1,39 @@
-# Hi, I'm Ali Zahran 👋
+# Hi, I'm Ali Zahran
 
-Founder of **Kings Shop**, Special Chemistry student, and beginner programmer based in Egypt. I use AI tools for most of my coding while I learn, and I build practical tools and automation step by step.
+Founder of **Kings Shop**, a third-year **Special Chemistry** student in the Faculty of Science at **Capital University (formerly Helwan University)**, and a beginner programmer based in Egypt.
+
+I build practical tools with AI assistance while I learn programming step by step. I am honest about my current level: these projects are learning work, documented clearly and improved over time.
 
 ## What I do
 
-- 🛍️ **Kings Shop** — store tools, automation, and customer-support workflows
-- 💻 **Development (beginner, AI-assisted)** — learning Python, web apps, automation, and data basics with AI help
-- 🧪 **Chemistry** — studying Special Chemistry and exploring where science meets software
+- **Kings Shop** — running the store and building safe tools for links, data cleaning, and customer-support workflows
+- **Chemistry** — studying Special Chemistry and turning course topics into clear notes and study tools
+- **Programming (beginner, AI-assisted)** — learning Python, web basics, automation, APIs, and data fundamentals
 
 ## Featured projects
 
-- [kings-shop-tools](https://github.com/Kingdomofcyber1/kings-shop-tools) — safe public Python tools: link building, phone checks, CSV cleaning, search URLs, text tools, and price math
-- [free-api-signals](https://github.com/Kingdomofcyber1/free-api-signals) — no-key public API signal collectors
-- [ai-skills](https://github.com/Kingdomofcyber1/ai-skills) — safe AI-agent skills and checklists for repo safety, GitHub Pages, README writing, and data cleaning
-- [General-Physics-](https://github.com/Kingdomofcyber1/General-Physics-) — interactive physics study pages ([live site](https://kingdomofcyber1.github.io/General-Physics-/))
-- [programming](https://github.com/Kingdomofcyber1/programming) — programming and Python study notes ([live site](https://kingdomofcyber1.github.io/programming/))
-- [Kings-shop](https://github.com/Kingdomofcyber1/Kings-shop) — public home for Kings Shop information and safe tooling
+- [DeskScan Chemistry showcase](https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase) — clean public showcase of my chemistry study tools: periodic table, equation balancing, molar mass, solubility, and acids and bases
+- [Kings Shop](https://github.com/Kingdomofcyber1/Kings-shop) — public home for Kings Shop information and safe tooling
+- [kings-shop-tools](https://github.com/Kingdomofcyber1/kings-shop-tools) — safe public Python utilities for links, CSV cleaning, text, and price math
+- [Electrochemistry](https://github.com/Kingdomofcyber1/electrochem) — electrochemistry study materials
+- [Data Engineering Notes](https://github.com/Kingdomofcyber1/Data-Engineering-Notes) — beginner data-engineering study notes
+- [General Physics](https://github.com/Kingdomofcyber1/General-Physics-) — interactive physics study pages
 
 ## Learning now
 
 - Python fundamentals and small automation scripts
 - Git and GitHub: branches, pull requests, Issues, and safe publishing
-- Data basics: CSV cleaning, APIs, and simple dashboards
+- Data basics: CSV cleaning, public APIs, and simple dashboards
 - Chemistry + software: study tools and clear scientific notes
 
 ## How I work
 
 - Honest about being a beginner and about AI assistance
-- No private customer, supplier, payment, or credential data in public repos
-- Small useful projects, documented clearly, improved step by step
+- No private customer, supplier, payment, credential, or personal data in public repositories
+- Small, useful projects first — then clearer documentation and steady improvement
 
 ## Connect
 
-- 🤖 Kings Shop helper bot: https://t.me/kings_shop_helper_bot
-- 📍 Egypt
+- Kings Shop: https://kingsshop.store
+- Kings Shop helper bot: https://t.me/kings_shop_helper_bot
+- Location: Egypt
