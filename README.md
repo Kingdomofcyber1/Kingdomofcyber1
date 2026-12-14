@@ -67,3 +67,25 @@ More study notes: [Electrochemistry](https://github.com/Kingdomofcyber1/electroc
 | ⚛️ Physics tools | https://kingdomofcyber1.github.io/General-Physics-/tools.html |
 | 💻 Programming Study Hub | https://kingdomofcyber1.github.io/programming/ |
 | 👑 Kings Shop | https://kingdomofcyber1.github.io/Kings-shop/ |
+| Gas laws | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/gas.html |
+
+
+## What I built & checked ✅
+
+I build with AI assistance and then check the results myself against known values before publishing. Sample verified outputs (checked on the live sites, 2026-12-14):
+
+| Tool | Input | Verified output |
+|---|---|---|
+| DeskScan molar mass | `H2O` | 18.02 g/mol (H 11.19%, O 88.81%) |
+| DeskScan equation balancer | `H2 + O2 -> H2O` | `2 H2 + O2 → 2 H2O` |
+| DeskScan pH calculator | `[H+] = 0.001` | pH 3.00 |
+| DeskScan gas laws | 1 mol, 273.15 K, 1 atm | V = 22.414 L |
+| DeskScan Gibbs energy | ΔH −100 kJ/mol, ΔS −100 J/(mol·K), 298 K | ΔG = −70.20 kJ/mol (spontaneous) |
+| DeskScan electrochemistry | Daniell cell | E°cell = 1.10 V |
+| Physics tools | V = IR example (2 A, 6 Ω) | V = 12 V, P = 24 W |
+| Programming hub | decimal 13 | binary 1101 |
+
+More DeskScan pages: [Gas laws & thermodynamics](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/gas.html) · [Kinetics & electrochemistry](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/tools.html) · [Subject tools](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/subjects.html)
+
+Still learning: automated tests are on my roadmap; until then I verify calculators manually with known examples and say so honestly.
+ 
