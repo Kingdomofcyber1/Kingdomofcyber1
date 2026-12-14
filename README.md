@@ -45,3 +45,13 @@ More study notes: [Electrochemistry](https://github.com/Kingdomofcyber1/electroc
 
 - Kings Shop helper bot: https://t.me/kings_shop_helper_bot
 - Location: Egypt
+
+## Roadmap & language plan
+
+**Now:** Python + HTML/CSS/JavaScript foundations; SQL/SQLite with dummy data; Google Apps Script for Sheets/Drive automation; light TypeScript in web projects.
+
+**Later:** R or Julia for chemistry data/simulation; Go if a bot or API needs it.
+
+**Not now:** Rust, C#, Flutter, Kotlin — too much surface area while building fundamentals.
+
+**Study-tool roadmap:** DeskScan subject pages (kinetics, electrochemistry, spectrophotometry, stereochemistry, transition elements, physical organic, micro analysis, biochemistry, catalysis, nanomaterials, cement, practical physical chemistry) using original summaries only — never copied course files or private data. See [DeskScan subjects](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/subjects.html) and [kinetics/electrochemistry tools](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/tools.html).
