@@ -19,7 +19,7 @@ I build practical tools with AI assistance while I learn programming step by ste
 | 🛠️ **kings-shop-tools** | Safe public Python utilities for links, CSV cleaning, text, and price math | [Repo](https://github.com/Kingdomofcyber1/kings-shop-tools) |
 | ⚛️ **General Physics** | Interactive bilingual physics study pages | [Repo](https://github.com/Kingdomofcyber1/General-Physics-) |
 | 🤖 **ai-skills** | Notes and experiments on working effectively with AI tools | [Repo](https://github.com/Kingdomofcyber1/ai-skills) |
-| 💻 **Programming Fundamentals** | My programming learning journey: fundamentals, practice, small projects | [Repo](https://github.com/Kingdomofcyber1/programming-fundamentals) |
+| 💻 **Programming Fundamentals** | My programming learning journey: fundamentals, practice, small projects | [Repo](https://github.com/Kingdomofcyber1/programming) |
 
 More study notes: [Electrochemistry](https://github.com/Kingdomofcyber1/electrochem) · [Data Engineering Notes](https://github.com/Kingdomofcyber1/Data-Engineering-Notes) · [free-api-signals](https://github.com/Kingdomofcyber1/free-api-signals)
 
