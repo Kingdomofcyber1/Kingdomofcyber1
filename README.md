@@ -12,7 +12,7 @@ I build practical tools with AI assistance while I learn programming step by ste
 
 ## Featured projects
 
-- [DeskScan Chemistry showcase](https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase) — clean public showcase of my chemistry study tools: periodic table, equation balancing, molar mass, solubility, and acids and bases
+- [DeskScan Chemistry showcase](https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase) — clean public showcase of my chemistry study tools: periodic table, equation balancing, molar mass, solubility, and acids and bases; [Live site](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/)
 - [Kings Shop](https://github.com/Kingdomofcyber1/Kings-shop) — public home for Kings Shop information and safe tooling
 - [kings-shop-tools](https://github.com/Kingdomofcyber1/kings-shop-tools) — safe public Python utilities for links, CSV cleaning, text, and price math
 - [Electrochemistry](https://github.com/Kingdomofcyber1/electrochem) — electrochemistry study materials
