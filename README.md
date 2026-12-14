@@ -55,3 +55,15 @@ More study notes: [Electrochemistry](https://github.com/Kingdomofcyber1/electroc
 **Not now:** Rust, C#, Flutter, Kotlin — too much surface area while building fundamentals.
 
 **Study-tool roadmap:** DeskScan subject pages (kinetics, electrochemistry, spectrophotometry, stereochemistry, transition elements, physical organic, micro analysis, biochemistry, catalysis, nanomaterials, cement, practical physical chemistry) using original summaries only — never copied course files or private data. See [DeskScan subjects](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/subjects.html) and [kinetics/electrochemistry tools](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/tools.html).
+
+## My websites
+
+| Site | Link |
+| --- | --- |
+| 🧪 DeskScan Chemistry | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/ |
+| ⏱️⚡ Kinetics & Electrochemistry | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/tools.html |
+| 📚 Subject study tools | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/subjects.html |
+| ⚛️ General Physics | https://kingdomofcyber1.github.io/General-Physics-/ |
+| ⚛️ Physics tools | https://kingdomofcyber1.github.io/General-Physics-/tools.html |
+| 💻 Programming Study Hub | https://kingdomofcyber1.github.io/programming/ |
+| 👑 Kings Shop | https://kingdomofcyber1.github.io/Kings-shop/ |
