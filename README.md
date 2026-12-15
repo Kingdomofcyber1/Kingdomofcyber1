@@ -15,10 +15,11 @@ I build practical tools with AI assistance while I learn programming step by ste
 | Project | What it is | Link |
 | --- | --- | --- |
 | 🧪 **DeskScan Chemistry** | Bilingual (Arabic/English) chemistry study website: full 118-element periodic table, molar mass & percent composition, equation balancer, pH, dilution & limiting-reagent calculators, solubility, flashcards and quiz | [Live site](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/) · [Code](https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase) |
+| ⚗️ **Chemistry Lab Tools** | Arabic/English concentration, dilution and mass calculator + lab experiment organizer (localStorage, CSV export) | [Live app](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chemistry-lab-tools/) · [Code](https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase/tree/main/chemistry-lab-tools) |
 | 👑 **Kings Shop** | Public home for Kings Shop information and safe tooling | [Repo](https://github.com/Kingdomofcyber1/Kings-shop) · [Helper bot](https://t.me/kings_shop_helper_bot) |
 | 🛠️ **kings-shop-tools** | Safe public Python utilities for links, CSV cleaning, text, and price math | [Repo](https://github.com/Kingdomofcyber1/kings-shop-tools) |
 | ⚛️ **General Physics** | Interactive bilingual physics study pages | [Repo](https://github.com/Kingdomofcyber1/General-Physics-) |
-| 🤖 **ai-skills** | Notes and experiments on working effectively with AI tools | [Repo](https://github.com/Kingdomofcyber1/ai-skills) |
+| 🤖 **ai-skills** | Reusable AI agent skills I wrote: chemistry app building, GitHub profile growth, LinkedIn network growth | [Skills](https://github.com/Kingdomofcyber1/ai-skills/tree/main/skills) · [Repo](https://github.com/Kingdomofcyber1/ai-skills) |
 | 💻 **Programming Fundamentals** | My programming learning journey: fundamentals, practice, small projects | [Repo](https://github.com/Kingdomofcyber1/programming) |
 
 More study notes: [Electrochemistry](https://github.com/Kingdomofcyber1/electrochem) · [Data Engineering Notes](https://github.com/Kingdomofcyber1/Data-Engineering-Notes) · [free-api-signals](https://github.com/Kingdomofcyber1/free-api-signals)
