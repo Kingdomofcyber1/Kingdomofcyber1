@@ -92,3 +92,6 @@ More DeskScan pages: [Gas laws & thermodynamics](https://kingdomofcyber1.github.
 
 Still learning: automated tests are on my roadmap; until then I verify calculators manually with known examples and say so honestly.
  
+## Agensi skills
+
+- Agensi skills: https://www.agensi.io/creators/ali-zahran
