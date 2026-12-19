@@ -1,6 +1,6 @@
 # Hi, I'm Ali Zahran 👋
 
-Founder of **Kings Shop**, a third-year **Special Chemistry** student in the Faculty of Science at **Capital University (formerly Helwan University)**, and a beginner programmer based in Egypt.
+Owner of **Kings Shop**, a third-year **Special Chemistry** student in the Faculty of Science at **Capital University (formerly Helwan University)**, and a beginner programmer based in Egypt.
 
 I build practical tools with AI assistance while I learn programming step by step. I am honest about my current level: these projects are learning work, documented clearly and improved over time. I work in **Arabic and English**.
 
