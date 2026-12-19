@@ -15,6 +15,7 @@ I build practical tools with AI assistance while I learn programming step by ste
 | Project | What it is | Link |
 | --- | --- | --- |
 | 🧪 **DeskScan Chemistry** | Bilingual (Arabic/English) chemistry study website: full 118-element periodic table, molar mass & percent composition, equation balancer, pH, dilution & limiting-reagent calculators, solubility, flashcards and quiz | [Live site](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/) · [Code](https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase) |
+| 📝 **CHM 3101 Interactive Quizzes (Lectures 1–3)** | Interactive revision quizzes for classmates: 15 + 15 + 16 questions, optional scientific Arabic translation, tappable word meanings/glossary, English + Arabic explanations, topic colours/analysis, 15-minute exam mode | [Lecture 1](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/) · [Lecture 2](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/) · [Lecture 3](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/) · [Code](https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase) |
 | ⚗️ **Chemistry Lab Tools** | Arabic/English concentration, dilution and mass calculator + lab experiment organizer (localStorage, CSV export) | [Live app](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chemistry-lab-tools/) · [Code](https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase/tree/main/chemistry-lab-tools) |
 | 👑 **Kings Shop** | Public home for Kings Shop information and safe tooling | [Repo](https://github.com/Kingdomofcyber1/Kings-shop) · [Helper bot](https://t.me/kings_shop_helper_bot) |
 | 🛠️ **kings-shop-tools** | Safe public Python utilities for links, CSV cleaning, text, and price math | [Repo](https://github.com/Kingdomofcyber1/kings-shop-tools) |
@@ -64,6 +65,9 @@ More study notes: [Electrochemistry](https://github.com/Kingdomofcyber1/electroc
 | Site | Link |
 | --- | --- |
 | 🧪 DeskScan Chemistry | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/ |
+| 📝 CHM 3101 Quiz Lecture 1 | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/ |
+| 📝 CHM 3101 Quiz Lecture 2 | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/ |
+| 📝 CHM 3101 Quiz Lecture 3 | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/ |
 | ⏱️⚡ Kinetics & Electrochemistry | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/tools.html |
 | 📚 Subject study tools | https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/subjects.html |
 | ⚛️ General Physics | https://kingdomofcyber1.github.io/General-Physics-/ |
